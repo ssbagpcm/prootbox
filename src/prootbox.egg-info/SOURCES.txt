@@ -1,0 +1,12 @@
+LICENSE
+MANIFEST.in
+README.md
+pyproject.toml
+src/prootbox/__init__.py
+src/prootbox/__main__.py
+src/prootbox/_core.py
+src/prootbox.egg-info/PKG-INFO
+src/prootbox.egg-info/SOURCES.txt
+src/prootbox.egg-info/dependency_links.txt
+src/prootbox.egg-info/entry_points.txt
+src/prootbox.egg-info/top_level.txt

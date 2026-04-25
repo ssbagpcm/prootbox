@@ -1,0 +1,2 @@
+[console_scripts]
+prootbox = prootbox.__main__:main
